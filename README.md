@@ -42,6 +42,9 @@ et d'approfondir mes connaissances en architecture logicielle
 ![VSCode](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logoColor=white)
 ![UML](https://img.shields.io/badge/-UML-02569B?style=flat-square&logo=uml&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Photoshop](https://img.shields.io/badge/-Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Premiere Pro](https://img.shields.io/badge/-Premiere%20Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
+![After Effects](https://img.shields.io/badge/-After%20Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
 
 ### Concepts et architectures
 
@@ -68,7 +71,8 @@ interactives, la manipulation du DOM et le stockage local.
 
 Un projet personnel de développement web qui me permet
 de travailler sur la conception d'une application,
-la modélisation de données et l'architecture MVC.
+la modélisation de données et l'architecture MVC 
+avec integration d'une API TMDB.
 
 **Technologies :** PHP, SQL, HTML, CSS, UML
 
@@ -83,7 +87,8 @@ la modélisation de données et l'architecture MVC.
 - 🖥️ Hardware et technologies graphiques
 - 🎮 Jeux-vidéos / Emulation et Portage
 - 📖 Mangas / Anime
-- 🎬 Films (pratiquement cinéphile)
+- 🎬 Montage Photo et vidéo
+- 🖥️ Assemblage de PC (Gamer et Bureautique)
   
 
 ## Me contacter 📬
