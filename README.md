@@ -7,7 +7,7 @@ Actuellement en formation **Développeur Web et Web Mobile (DWWM)**
 le développement logiciel et la technologie.
 
 J'aime comprendre le fonctionnement des
-technologies que j'utilise, résoudre des problèmes et explorer
+technologies que j'utilise, les maîtriser, résoudre des problèmes et explorer
 de nouveaux domaines.
 
 Mon objectif à long terme est de devenir **Software Engineer**
@@ -16,9 +16,9 @@ et d'approfondir mes connaissances en architecture logicielle
 - 🌱 J'apprends actuellement le développement Full Stack.
 - 🔭 Je travaille sur mes projets personnels et ma formation.
 - 🎯 Mon objectif est de poursuivre mes études en informatique.
-- 🌍 Je parle français et anglais (C2).
+- 🌍 Je parle Français et Anglais (C2).
 - 📍 Basé à Toulouse, France.
-- 🎮 Passionné de jeux vidéo, de hardware, d'optimisation et de Technologie en géneral.
+- 🎮 Passionné de Jeux vidéo, de Hardware, d'Optimisation et de Technologie en géneral.
 - ⚡ Fun fact : je passe parfois plus de temps à optimiser mes jeux qu'à y jouer. ( Optiscaler, Mods Opti etc etc )
 
 ## Mes compétences 🧠
@@ -75,7 +75,7 @@ interactives, la manipulation du DOM et le stockage local.
 Un projet personnel de développement web qui me permet
 de travailler sur la conception d'une application,
 la modélisation de données et l'architecture MVC 
-avec integration d'une API TMDB.
+avec integration d'une API TMDB. (En Production)
 
 **Technologies :** PHP, SQL, HTML, CSS, UML
 
