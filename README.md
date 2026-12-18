@@ -1,4 +1,4 @@
-# Salut, moi c'est Yanisse ! 
+# Salut, moi c'est Yanisse
 
 ## À propos de moi 🚀
 
