@@ -18,8 +18,8 @@ et d'approfondir mes connaissances en architecture logicielle
 - 🎯 Mon objectif est de poursuivre mes études en informatique.
 - 🌍 Je parle français et anglais (C2).
 - 📍 Basé à Toulouse, France.
-- 🎮 Passionné de jeux vidéo, de hardware et d'optimisation.
-- ⚡ Fun fact : je passe parfois plus de temps à optimiser mes jeux qu'à y jouer.
+- 🎮 Passionné de jeux vidéo, de hardware, d'optimisation et de Technologie en géneral.
+- ⚡ Fun fact : je passe parfois plus de temps à optimiser mes jeux qu'à y jouer. ( Optiscaler, Mods Opti etc etc )
 
 ## Mes compétences 🧠
 
@@ -45,6 +45,8 @@ et d'approfondir mes connaissances en architecture logicielle
 ![Photoshop](https://img.shields.io/badge/-Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
 ![Premiere Pro](https://img.shields.io/badge/-Premiere%20Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
 ![After Effects](https://img.shields.io/badge/-After%20Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
+![VirtualBox](https://shields.io)
+
 
 ### Concepts et architectures
 
@@ -54,6 +56,7 @@ et d'approfondir mes connaissances en architecture logicielle
 - Conception UML
 - Maquettage UX/UI
 - Responsive Design
+- Mise en Place de VM (Oracle Virtual Box)
 
 ## Mes projets 💻
 
