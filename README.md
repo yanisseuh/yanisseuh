@@ -1,4 +1,4 @@
-# Salut, moi c'est Yanisse ! 👋
+# Salut, moi c'est Yanisse ! 
 
 ## À propos de moi 🚀
 
@@ -12,7 +12,6 @@ de nouveaux domaines.
 
 Mon objectif à long terme est de devenir **Software Engineer**
 et d'approfondir mes connaissances en architecture logicielle
-et en cybersécurité.
 
 - 🌱 J'apprends actuellement le développement Full Stack.
 - 🔭 Je travaille sur mes projets personnels et ma formation.
@@ -78,11 +77,14 @@ la modélisation de données et l'architecture MVC.
 ## Mes centres d'intérêt 🔍
 
 - 💻 Ingénierie logicielle
-- 🔐 Cybersécurité et DevSecOps
 - 🌐 Développement Full Stack
 - ⚙️ Optimisation des performances
 - 🎨 Design et interfaces utilisateurs
 - 🖥️ Hardware et technologies graphiques
+- 🎮 Jeux-vidéos / Emulation et Portage
+- 📖 Mangas / Anime
+- 🎬 Films (pratiquement cinéphile)
+  
 
 ## Me contacter 📬
 
