@@ -1,16 +1,91 @@
-## Hi there 👋
+# Salut, moi c'est Yanisse ! 👋
 
-<!--
-**yanisseuh/yanisseuh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## À propos de moi 🚀
 
-Here are some ideas to get you started:
+Actuellement en formation **Développeur Web et Web Mobile (DWWM)**
+à l'ADRAR de Ramonville, je suis passionné par l'informatique,
+le développement logiciel et la technologie.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+J'aime comprendre le fonctionnement des
+technologies que j'utilise, résoudre des problèmes et explorer
+de nouveaux domaines.
+
+Mon objectif à long terme est de devenir **Software Engineer**
+et d'approfondir mes connaissances en architecture logicielle
+et en cybersécurité.
+
+- 🌱 J'apprends actuellement le développement Full Stack.
+- 🔭 Je travaille sur mes projets personnels et ma formation.
+- 🎯 Mon objectif est de poursuivre mes études en informatique.
+- 🌍 Je parle français et anglais (C2).
+- 📍 Basé à Toulouse, France.
+- 🎮 Passionné de jeux vidéo, de hardware et d'optimisation.
+- ⚡ Fun fact : je passe parfois plus de temps à optimiser mes jeux qu'à y jouer.
+
+## Mes compétences 🧠
+
+### Développement Front-End
+
+![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+### Développement Back-End
+
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### Outils et conception
+
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![VSCode](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logoColor=white)
+![UML](https://img.shields.io/badge/-UML-02569B?style=flat-square&logo=uml&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+### Concepts et architectures
+
+- Programmation orientée objet (POO)
+- Architecture MVC
+- Modélisation de bases de données (MCD / MLD)
+- Conception UML
+- Maquettage UX/UI
+- Responsive Design
+
+## Mes projets 💻
+
+### 🌊 AeroWave
+
+Un bureau virtuel interactif inspiré de l'esthétique
+Frutiger Aero des années 2000.
+
+Ce projet me permet d'explorer la création d'interfaces
+interactives, la manipulation du DOM et le stockage local.
+
+**Technologies :** HTML, CSS, JavaScript
+
+### 🎞️ Pellicule
+
+Un projet personnel de développement web qui me permet
+de travailler sur la conception d'une application,
+la modélisation de données et l'architecture MVC.
+
+**Technologies :** PHP, SQL, HTML, CSS, UML
+
+**Outils :** Figma, Wireframes, Mockups, Style Tile
+
+## Mes centres d'intérêt 🔍
+
+- 💻 Ingénierie logicielle
+- 🔐 Cybersécurité et DevSecOps
+- 🌐 Développement Full Stack
+- ⚙️ Optimisation des performances
+- 🎨 Design et interfaces utilisateurs
+- 🖥️ Hardware et technologies graphiques
+
+## Me contacter 📬
+
+- 📧 Email : yanisse956@gmail.com
+
+---
