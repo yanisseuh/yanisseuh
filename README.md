@@ -60,7 +60,7 @@ et d'approfondir mes connaissances en architecture logicielle
 
 ## Mes projets 💻
 
-### 🌊 AeroWave
+### 🌊 [AeroWave](https://github.com/yanisseuh/AeroWave)
 
 Un bureau virtuel interactif inspiré de l'esthétique
 Frutiger Aero des années 2000.
@@ -80,6 +80,18 @@ avec integration d'une API TMDB. (En Production)
 **Technologies :** PHP, SQL, HTML, CSS, UML
 
 **Outils :** Figma, Wireframes, Mockups, Style Tile
+
+### 🎮 [FrameLog](https://github.com/yanisseuh/FrameLog)
+
+Étant passionné de hardware et de jeux vidéo, j'ai voulu créer
+un outil pour garder une trace de mes benchmarks et comparer
+mes performances selon les réglages graphiques et les
+configurations utilisées.
+
+Ce projet m'a permis d'approfondir mes connaissances en
+JavaScript, en architecture MVC et en gestion de bases de données.
+
+**Technologies :** HTML, CSS, JavaScript, Chart.js, PHP, MySQL et Docker.
 
 ## Mes centres d'intérêt 🔍
 
