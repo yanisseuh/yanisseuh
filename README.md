@@ -70,7 +70,7 @@ interactives, la manipulation du DOM et le stockage local.
 
 **Technologies :** HTML, CSS, JavaScript
 
-### 🎞️ Pellicule
+### 🎞️ Pellicule (⚠️ En développement )
 
 Un projet personnel de développement web qui me permet
 de travailler sur la conception d'une application,
