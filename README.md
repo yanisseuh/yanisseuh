@@ -70,12 +70,12 @@ interactives, la manipulation du DOM et le stockage local.
 
 **Technologies :** HTML, CSS, JavaScript
 
-### 🎞️ Pellicule (⚠️ En développement )
+### 🎞️ [Pellicule](https://github.com/yanisseuh/Pellicule)
 
 Un projet personnel de développement web qui me permet
 de travailler sur la conception d'une application,
 la modélisation de données et l'architecture MVC 
-avec integration d'une API TMDB. (En Production)
+avec integration d'une API TMDB.
 
 **Technologies :** PHP, SQL, HTML, CSS, UML
 
